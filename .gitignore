@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+media/
+*.mp4
+*.webm
+.DS_Store
